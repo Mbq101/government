@@ -1,0 +1,16 @@
+HTTrack3.52-0 launched on Sun, 13 Dec 2026 15:24:26 at https://www.argentina.gob.ar/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "es, en, *" https://www.argentina.gob.ar/ -O1 "C:\Mis lugares Web\gob" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:24:52	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://www.argentina.gob.ar/)
+15:52:34	Error: 	"Not Found" (404) at link https://www.argentina.gob.ar/Popover requires tooltip.js (from https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/vendor/bootstrap/js/bootstrap.min.js?tpw4en)
+15:56:19	Info: 	Retry after error 502 (Bad Gateway) at link https://www.argentina.gob.ar/node/55180 (from https://www.argentina.gob.ar/educacion/progresar)
+15:58:40	Error: 	Exit requested by shell or user
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)
+* * MIRROR ABORTED! * *
+The mirror stopped before the end. Start it again with --continue to resume it.
+The cache is kept: nothing has to be restored or deleted by hand.
