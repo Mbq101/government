@@ -1,0 +1,23 @@
+body {font-family:Arial;}
+
+.search, 
+ul.nav, 
+.jPanel, 
+.hr, 
+.clear, 
+.shield, 
+.bgImg, 
+.crumbtrail, 
+.rightContent, 
+.footerLinks, 
+.leftNav, 
+.top, 
+.thumb245, 
+.thumb90, 
+.thumb150, 
+.pagination, 
+.thumb135, 
+.newsFeed, 
+.ttlCommentOn, 
+.comment_form
+{display:none;}
